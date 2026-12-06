@@ -1,0 +1,25 @@
+.main-disp {
+    background-color: #484444;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    text-align: right;
+    min-height: 75px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+}
+
+.history-disp {
+    color: #aaaaaa;
+    font-size: 14px;
+    min-height: 18px;
+}
+
+.value-disp {
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}

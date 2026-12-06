@@ -1,0 +1,31 @@
+button {
+    height: 60px;
+    border: none;
+    border-radius: 10px;
+    background-color: #3d3d3d;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+.delete-btn {
+    background-color: #d97706;
+}
+
+.operator-btn {
+    background-color: #2563eb;
+}
+
+.equals-btn {
+    background-color: #16a34a;
+}
+.wide-btn {
+    grid-column: span 2;
+}
+
+.specific-clear{
+    grid-column: span 2;
+    background-color: rgb(175, 114, 114);
+}
